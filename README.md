@@ -12,8 +12,9 @@
 [![Swift](https://img.shields.io/badge/Swift-6.2%20Native-F05138?style=flat-square&logo=swift&logoColor=white)](https://github.com/mengangs/RubyReel/releases)
 [![Package](https://img.shields.io/badge/IPA-Unsigned%20Universal-9B1B30?style=flat-square)](https://github.com/mengangs/RubyReel/releases/latest)
 [![Releases](https://img.shields.io/github/v/release/mengangs/RubyReel?style=flat-square&color=121214&label=Latest)](https://github.com/mengangs/RubyReel/releases/latest)
+[![Afdian](https://img.shields.io/badge/%E7%88%B1%E5%8F%91%E7%94%B5-%E8%B5%9E%E5%8A%A9%E6%94%AF%E6%8C%81-6759A8?style=flat-square&logo=buymeacoffee&logoColor=white)](https://afdian.com/a/mengangs)
 
-[下载最新安装包 v1.3.0](https://github.com/mengangs/RubyReel/releases/download/v1.3.0/RubyReel-v1.3.0-unsigned.ipa) · [查看全部版本记录](https://github.com/mengangs/RubyReel/releases)
+[下载最新安装包 v1.3.0](https://github.com/mengangs/RubyReel/releases/download/v1.3.0/RubyReel-v1.3.0-unsigned.ipa) · [查看全部版本记录](https://github.com/mengangs/RubyReel/releases) · [爱发电赞助支持](#支持与赞助)
 
 </div>
 
@@ -26,7 +27,7 @@
 | 项目 | 规格说明 |
 | :--- | :--- |
 | **当前正式版本** | `v1.3.0`（Build `12`） |
-| **系统要求** | iPhone · **iOS 26.0 及以上** |
+| **平台与系统要求** | 目前仅提供 **iOS 版（需 iOS 26.0 及以上，暂不支持旧版 iOS）**；后续将持续打磨并推出 **tvOS** 版本 |
 | **分发形态** | 纯净通用无签名 `.ipa`（已彻底剥离个人开发签名目录与描述文件） |
 | **数据与隐私** | 观影账本、收藏与缓存 100% 存储于本机沙盒，支持原生 JSON 备份导出与恢复 |
 
@@ -88,6 +89,21 @@ c867eece8db6fd3fce78be3a55c86763718ab7c0f759d7d83ef0b4df70ec3f5a  RubyReel-v1.3.
 | `v1.2.0` | 2026-11-28 | Apple TV 纵向影院书架首页、原生液态玻璃分段栏与菜单、2D 液态红宝石加载、1080p 保真交接与三档预加载策略 | [Release v1.2.0](https://github.com/mengangs/RubyReel/releases/tag/v1.2.0) |
 | `v1.1.0` | 2026-11-27 | 国际区号与扫码登录同步、全屏横屏观影、沉浸推荐频道、上新日历、多季切换与六款桌面图标 | [Release v1.1.0](https://github.com/mengangs/RubyReel/releases/tag/v1.1.0) |
 | `v1.0.0` | 2026-11-24 | 初始发布：iOS 26+ 原生液态玻璃短剧影院、三槽位竖屏播放器、按需画中画与本地离线缓存 | [Release v1.0.0](https://github.com/mengangs/RubyReel/releases/tag/v1.0.0) |
+
+---
+
+## 支持与赞助
+
+<div align="center">
+
+如果 **Ruby** 为你带来了纯净流畅的观影体验，欢迎请作者喝杯咖啡，你的鼓励是项目持续打磨与后续 **tvOS** 大屏版研发的动力。
+
+<a href="https://afdian.com/a/mengangs"><img src="https://img.shields.io/badge/%E7%88%B1%E5%8F%91%E7%94%B5-%E8%AF%B7%E4%BD%9C%E8%80%85%E5%96%9D%E6%9D%AF%E5%92%96%E5%95%A1-6759A8?style=for-the-badge&logo=buymeacoffee&logoColor=white&labelColor=121214" alt="爱发电赞助"></a>
+
+[**afdian.com/a/mengangs**](https://afdian.com/a/mengangs)<br>
+<sub>支持支付宝、微信（可一次性支持或按月赞助） · 点亮仓库 Star 同样是很大的支持</sub>
+
+</div>
 
 ---
 
